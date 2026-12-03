@@ -1,3 +1,13 @@
+# pc1
+
+Copy this line, open **Terminal** on pc1, paste it and press Enter. Click **Yes** when Windows asks.
+
+```powershell
+irm https://raw.githubusercontent.com/yougame-co/test-pc-bootstrap/cf869f805492025d23b81f28e0adeb9615b9de99/pc1.ps1 -OutFile $env:TEMP\pc1.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\pc1.ps1
+```
+
+It sets up OpenSSH, the agents' Windows user and Tailscale. You only sign in to Tailscale when its page opens.
+
 # New test PC bootstrap
 
 `setup-test-pc.ps1` configures a dedicated new Windows test PC. Run it in elevated,
